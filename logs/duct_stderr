@@ -1,0 +1,263 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:47:52,694 [    INFO] Validating 230 files
+2026-12-19 12:48:02,309 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:02,321 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:02,459 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:02,870 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:03,156 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:03,187 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:03,342 [    INFO] [1/230] sub-C406/sub-C406_ses-20230312T204352_image+ophys.nwb: 2 issues
+2026-12-19 12:48:03,398 [    INFO] [2/230] sub-C406/sub-C406_ses-20230301T185359_image+ophys.nwb: 2 issues
+2026-12-19 12:48:03,628 [    INFO] [3/230] sub-C406/sub-C406_ses-20230303T232340_image+ophys.nwb: 2 issues
+2026-12-19 12:48:03,956 [    INFO] [4/230] sub-C398/sub-C398_ses-20230312T173556_image+ophys.nwb: 2 issues
+2026-12-19 12:48:04,324 [    INFO] [5/230] sub-C398/sub-C398_ses-20230303T172601_image+ophys.nwb: 2 issues
+2026-12-19 12:48:04,436 [    INFO] [6/230] sub-C398/sub-C398_ses-20230228T181103_image+ophys.nwb: 2 issues
+2026-12-19 12:48:07,939 [    INFO] [7/230] sub-C370/sub-C370_ses-20230312T162000_image+ophys.nwb: 2 issues
+2026-12-19 12:48:08,413 [    INFO] [8/230] sub-C370/sub-C370_ses-20230302T183851_image+ophys.nwb: 2 issues
+2026-12-19 12:48:12,390 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:18,337 [    INFO] [9/230] sub-C137/sub-C137_ses-20200205T140517_slice-slice-3_cell-P55_icephys.nwb: 2 issues
+2026-12-19 12:48:19,283 [    INFO] [10/230] sub-C137/sub-C137_ses-20200205T165943_slice-slice-5_cell-P57_icephys.nwb: 2 issues
+2026-12-19 12:48:21,633 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:48:22,644 [    INFO] [11/230] sub-C137/sub-C137_ses-20200205T163450_slice-slice-5_cell-P56_icephys.nwb: 2 issues
+2026-12-19 12:48:23,809 [    INFO] [12/230] sub-C137/sub-C137_ses-20200205T144955_slice-slice-4_cell-C53_icephys.nwb: 2 issues
+2026-12-19 12:48:39,666 [    INFO] [13/230] sub-C137/sub-C137_ses-20200205T171217_slice-slice-5_cell-P58_icephys.nwb: 2 issues
+2026-12-19 12:48:41,470 [    INFO] [14/230] sub-C137/sub-C137_ses-20200205T120854_slice-slice-2_cell-P54_icephys.nwb: 2 issues
+2026-12-19 12:48:44,276 [    INFO] [15/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190117T142548_slice-slice-1_cell-P1_icephys.nwb: 2 issues
+2026-12-19 12:48:59,681 [    INFO] [16/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190131T162007_slice-slice-4_cell-B7_icephys.nwb: 2 issues
+2026-12-19 12:49:02,992 [    INFO] [17/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T171354_slice-slice-4_cell-P6_icephys.nwb: 2 issues
+2026-12-19 12:49:03,333 [    INFO] [18/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T132804_slice-slice-1_cell-C6_icephys.nwb: 2 issues
+2026-12-19 12:49:06,938 [    INFO] [19/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T153524_slice-slice-2_cell-P5_icephys.nwb: 2 issues
+2026-12-19 12:49:08,550 [    INFO] [20/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T161557_slice-slice-3_cell-C8_icephys.nwb: 2 issues
+2026-12-19 12:49:15,196 [    INFO] [21/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190208T172331_slice-slice-4_cell-P9_icephys.nwb: 2 issues
+2026-12-19 12:49:27,564 [    INFO] [22/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190208T162935_slice-slice-3_cell-P8_icephys.nwb: 2 issues
+2026-12-19 12:49:46,774 [    INFO] [23/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190208T150636_slice-slice-2_cell-C10_icephys.nwb: 2 issues
+2026-12-19 12:49:48,477 [    INFO] [24/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T140021_slice-slice-1_cell-C7_icephys.nwb: 2 issues
+2026-12-19 12:49:48,699 [    INFO] [25/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190118T150442_slice-slice-2_cell-P4_icephys.nwb: 2 issues
+2026-12-19 12:49:52,149 [    INFO] [26/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190117T154235_slice-slice-1_cell-P2_icephys.nwb: 2 issues
+2026-12-19 12:50:01,013 [    INFO] [27/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190208T141759_slice-slice-1_cell-P7_icephys.nwb: 2 issues
+2026-12-19 12:50:15,794 [    INFO] [28/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190208T180858_slice-slice-5_cell-P10_icephys.nwb: 2 issues
+2026-12-19 12:50:19,209 [    INFO] [29/230] sub-C395/sub-C395_ses-20230301T174600_image+ophys.nwb: 2 issues
+2026-12-19 12:50:19,734 [    INFO] [30/230] sub-C395/sub-C395_ses-20230303T223252_image+ophys.nwb: 2 issues
+2026-12-19 12:50:19,884 [    INFO] [31/230] sub-C395/sub-C395_ses-20230312T195202_image+ophys.nwb: 2 issues
+2026-12-19 12:50:28,568 [    INFO] [32/230] sub-C145/sub-C145_ses-20200116T132844_slice-slice-2_cell-P46_icephys.nwb: 2 issues
+2026-12-19 12:50:42,944 [    INFO] [33/230] sub-C145/sub-C145_ses-20200116T120211_slice-slice-1_cell-C46_icephys.nwb: 2 issues
+2026-12-19 12:50:52,717 [    INFO] [34/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190224T183059_slice-slice-4_cell-P11_icephys.nwb: 2 issues
+2026-12-19 12:50:56,714 [    INFO] [35/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190117T174309_slice-slice-4_cell-P3_icephys.nwb: 2 issues
+2026-12-19 12:50:59,190 [    INFO] [36/230] sub-in-vivo-9/sub-in-vivo-9_ses-20190131T130728_slice-slice-1_cell-C9_icephys.nwb: 2 issues
+2026-12-19 12:51:08,641 [    INFO] [37/230] sub-C145/sub-C145_ses-20200116T164953_slice-slice-4_cell-P49_icephys.nwb: 2 issues
+2026-12-19 12:51:08,712 [    INFO] [38/230] sub-C145/sub-C145_ses-20200116T150617_slice-slice-3_cell-C50_icephys.nwb: 2 issues
+2026-12-19 12:51:09,147 [    INFO] [39/230] sub-C145/sub-C145_ses-20200116T134519_slice-slice-3_cell-C47_icephys.nwb: 2 issues
+2026-12-19 12:51:11,849 [    INFO] [40/230] sub-C145/sub-C145_ses-20200116T160814_slice-slice-4_cell-P47_icephys.nwb: 2 issues
+2026-12-19 12:51:12,423 [    INFO] [41/230] sub-C145/sub-C145_ses-20200116T191200_slice-slice-6_cell-P50_icephys.nwb: 2 issues
+2026-12-19 12:51:14,520 [    INFO] [42/230] sub-C145/sub-C145_ses-20200116T144729_slice-slice-3_cell-C49_icephys.nwb: 2 issues
+2026-12-19 12:51:18,103 [    INFO] [43/230] sub-C145/sub-C145_ses-20200116T140142_slice-slice-3_cell-C48_icephys.nwb: 2 issues
+2026-12-19 12:51:18,209 [    INFO] [44/230] sub-3003/sub-3003_ses-20180226T170600_slice-slice-2_cell-B6_icephys.nwb: 2 issues
+2026-12-19 12:51:34,193 [    INFO] [45/230] sub-3003/sub-3003_ses-20180226T141748_slice-slice-1_cell-C3_icephys.nwb: 2 issues
+2026-12-19 12:51:34,762 [    INFO] [46/230] sub-3003/sub-3003_ses-20180226T154720_slice-slice-2_cell-B4_icephys.nwb: 2 issues
+2026-12-19 12:51:38,232 [    INFO] [47/230] sub-3003/sub-3003_ses-20180226T131515_slice-slice-1_cell-C2_icephys.nwb: 2 issues
+2026-12-19 12:51:39,791 [    INFO] [48/230] sub-3003/sub-3003_ses-20180226T172634_slice-slice-3_cell-C5_icephys.nwb: 2 issues
+2026-12-19 12:51:41,138 [    INFO] [49/230] sub-C141/sub-C141_ses-20200113T152647_slice-slice-1_cell-C39_icephys.nwb: 2 issues
+2026-12-19 12:51:43,112 [    INFO] [50/230] sub-C141/sub-C141_ses-20200113T161710_slice-slice-1_cell-C40_icephys.nwb: 2 issues
+2026-12-19 12:51:44,563 [    INFO] [51/230] sub-C145/sub-C145_ses-20200116T162242_slice-slice-4_cell-P48_icephys.nwb: 2 issues
+2026-12-19 12:51:44,705 [    INFO] [52/230] sub-3003/sub-3003_ses-20180226T163447_slice-slice-2_cell-B5_icephys.nwb: 2 issues
+2026-12-19 12:51:51,352 [    INFO] [53/230] sub-5014/sub-5014_ses-20190305T201336_slice-slice-5_cell-C25_icephys.nwb: 2 issues
+2026-12-19 12:51:58,565 [    INFO] [54/230] sub-C141/sub-C141_ses-20200113T182716_slice-slice-3_cell-C41_icephys.nwb: 2 issues
+2026-12-19 12:51:58,854 [    INFO] [55/230] sub-C141/sub-C141_ses-20200113T202831_slice-slice-5_cell-P4x_icephys.nwb: 2 issues
+2026-12-19 12:52:00,158 [    INFO] [56/230] sub-C141/sub-C141_ses-20200113T170648_slice-slice-2_cell-P40_icephys.nwb: 2 issues
+2026-12-19 12:52:02,598 [    INFO] [57/230] sub-5014/sub-5014_ses-20190305T163410_slice-slice-2_cell-C21_icephys.nwb: 2 issues
+2026-12-19 12:52:04,115 [    INFO] [58/230] sub-C141/sub-C141_ses-20200113T203826_slice-slice-5_cell-P42_icephys.nwb: 2 issues
+2026-12-19 12:52:06,466 [    INFO] [59/230] sub-C141/sub-C141_ses-20200113T172855_slice-slice-2_cell-P41_icephys.nwb: 2 issues
+2026-12-19 12:52:07,476 [    INFO] [60/230] sub-C141/sub-C141_ses-20200113T155946_slice-slice-1_cell-C3x_icephys.nwb: 2 issues
+2026-12-19 12:52:27,551 [    INFO] [61/230] sub-C141/sub-C141_ses-20200113T193442_slice-slice-4_cell-C42_icephys.nwb: 2 issues
+2026-12-19 12:52:31,147 [    INFO] [62/230] sub-5014/sub-5014_ses-20190305T160817_slice-slice-2_cell-C20_icephys.nwb: 2 issues
+2026-12-19 12:52:34,587 [    INFO] [63/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T201830_slice-slice-4_cell-P34_icephys.nwb: 2 issues
+2026-12-19 12:52:36,290 [    INFO] [64/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T224954_slice-slice-7_cell-P36_icephys.nwb: 2 issues
+2026-12-19 12:52:37,630 [    INFO] [65/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T170227_slice-slice-2_cell-C35_icephys.nwb: 2 issues
+2026-12-19 12:52:39,342 [    INFO] [66/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T234412_slice-slice-7_cell-P38_icephys.nwb: 3 issues
+2026-12-19 12:52:40,612 [    INFO] [67/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T212937_slice-slice-5_cell-P35_icephys.nwb: 2 issues
+2026-12-19 12:52:45,003 [    INFO] [68/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T001402_slice-slice-8_cell-P39_icephys.nwb: 2 issues
+2026-12-19 12:52:46,864 [    INFO] [69/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T162911_slice-slice-2_cell-P29_icephys.nwb: 2 issues
+2026-12-19 12:52:47,558 [    INFO] [70/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T164341_slice-slice-2_cell-P30_icephys.nwb: 2 issues
+2026-12-19 12:52:51,014 [    INFO] [71/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T160752_slice-slice-2_cell-P28_icephys.nwb: 2 issues
+2026-12-19 12:52:52,089 [    INFO] [72/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T155335_slice-slice-1_cell-P27_icephys.nwb: 2 issues
+2026-12-19 12:53:10,712 [    INFO] [73/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T171327_slice-slice-2_cell-C36_icephys.nwb: 2 issues
+2026-12-19 12:53:21,416 [    INFO] [74/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T174506_slice-slice-2_cell-C37_icephys.nwb: 2 issues
+2026-12-19 12:53:25,275 [    INFO] [75/230] sub-C392/sub-C392_ses-20230312T190756_image+ophys.nwb: 2 issues
+2026-12-19 12:53:25,394 [    INFO] [76/230] sub-C392/sub-C392_ses-20230303T214630_image+ophys.nwb: 2 issues
+2026-12-19 12:53:25,398 [    INFO] [77/230] sub-C392/sub-C392_ses-20230301T162942_image+ophys.nwb: 2 issues
+2026-12-19 12:53:28,484 [    INFO] [78/230] sub-C442/sub-C442_ses-20230304T170132_image+ophys.nwb: 2 issues
+2026-12-19 12:53:30,767 [    INFO] [79/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T195417_slice-slice-4_cell-P32_icephys.nwb: 2 issues
+2026-12-19 12:53:36,651 [    INFO] [80/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T200517_slice-slice-4_cell-P33_icephys.nwb: 2 issues
+2026-12-19 12:53:38,281 [    INFO] [81/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T230846_slice-slice-7_cell-P37_icephys.nwb: 2 issues
+2026-12-19 12:53:40,051 [    INFO] [82/230] sub-C442/sub-C442_ses-20230302T175458_image+ophys.nwb: 2 issues
+2026-12-19 12:53:40,189 [    INFO] [83/230] sub-C442/sub-C442_ses-20230312T223904_image+ophys.nwb: 2 issues
+2026-12-19 12:53:43,558 [    INFO] [84/230] sub-in-vivo-5/sub-in-vivo-5_ses-20190313T190105_slice-slice-3_cell-P31_icephys.nwb: 2 issues
+2026-12-19 12:53:58,236 [    INFO] [85/230] sub-C150/sub-C150_ses-20200115T125600_slice-slice-1_cell-C44_icephys.nwb: 2 issues
+2026-12-19 12:54:04,068 [    INFO] [86/230] sub-C150/sub-C150_ses-20200115T122317_slice-slice-1_cell-C43_icephys.nwb: 2 issues
+2026-12-19 12:54:04,889 [    INFO] [87/230] sub-4484/sub-4484_ses-20190311T155632_slice-slice-3_cell-C28_icephys.nwb: 2 issues
+2026-12-19 12:54:07,565 [    INFO] [88/230] sub-C150/sub-C150_ses-20200115T164620_slice-slice-4_cell-C45_icephys.nwb: 2 issues
+2026-12-19 12:54:08,095 [    INFO] [89/230] sub-C408/sub-C408_ses-20230304T001909_image+ophys.nwb: 2 issues
+2026-12-19 12:54:08,545 [    INFO] [90/230] sub-C150/sub-C150_ses-20200115T144852_slice-slice-3_cell-P43_icephys.nwb: 2 issues
+2026-12-19 12:54:08,599 [    INFO] [91/230] sub-C408/sub-C408_ses-20230312T213246_image+ophys.nwb: 2 issues
+2026-12-19 12:54:11,832 [    INFO] [92/230] sub-C408/sub-C408_ses-20230301T193714_image+ophys.nwb: 2 issues
+2026-12-19 12:54:15,318 [    INFO] [93/230] sub-C150/sub-C150_ses-20200115T172613_slice-slice-5_cell-P45_icephys.nwb: 2 issues
+2026-12-19 12:54:20,662 [    INFO] [94/230] sub-C150/sub-C150_ses-20200115T153109_slice-slice-3_cell-P44_icephys.nwb: 2 issues
+2026-12-19 12:54:23,965 [    INFO] [95/230] sub-C400/sub-C400_ses-20230228T185847_image+ophys.nwb: 2 issues
+2026-12-19 12:54:24,077 [    INFO] [96/230] sub-C400/sub-C400_ses-20230303T210035_image+ophys.nwb: 2 issues
+2026-12-19 12:54:24,393 [    INFO] [97/230] sub-C400/sub-C400_ses-20230312T182008_image+ophys.nwb: 2 issues
+2026-12-19 12:54:26,938 [    INFO] [98/230] sub-in-vivo-5-2/sub-in-vivo-5-2_ses-20190313T214849_slice-slice-6_cell-C38_icephys.nwb: 2 issues
+2026-12-19 12:54:31,014 [    INFO] [99/230] sub-4481/sub-4481_ses-20190312T153556_slice-slice-2_cell-B15_icephys.nwb: 2 issues
+2026-12-19 12:54:31,175 [    INFO] [100/230] sub-C150/sub-C150_ses-20200115T134701_slice-slice-2_cell-B19_icephys.nwb: 2 issues
+2026-12-19 12:54:36,436 [    INFO] [101/230] sub-4481/sub-4481_ses-20190312T204252_slice-slice-6_cell-P26_icephys.nwb: 2 issues
+2026-12-19 12:54:36,725 [    INFO] [102/230] sub-4481/sub-4481_ses-20190312T125911_slice-slice-1_cell-C29_icephys.nwb: 2 issues
+2026-12-19 12:54:47,102 [    INFO] [103/230] sub-4481/sub-4481_ses-20190312T132441_slice-slice-1_cell-C30_icephys.nwb: 2 issues
+2026-12-19 12:54:47,727 [    INFO] [104/230] sub-4481/sub-4481_ses-20190312T160349_slice-slice-2_cell-B16_icephys.nwb: 2 issues
+2026-12-19 12:54:47,750 [    INFO] [105/230] sub-4481/sub-4481_ses-20190312T202849_slice-slice-5_cell-P25_icephys.nwb: 2 issues
+2026-12-19 12:54:49,183 [    INFO] [106/230] sub-4481/sub-4481_ses-20190312T162715_slice-slice-3_cell-C32_icephys.nwb: 2 issues
+2026-12-19 12:54:53,447 [    INFO] [107/230] sub-4481/sub-4481_ses-20190312T210209_slice-slice-7_cell-B18_icephys.nwb: 2 issues
+2026-12-19 12:54:55,892 [    INFO] [108/230] sub-4481/sub-4481_ses-20190312T200730_slice-slice-5_cell-P24_icephys.nwb: 2 issues
+2026-12-19 12:54:57,096 [    INFO] [109/230] sub-C386/sub-C386_ses-20230302T190448_image+ophys.nwb: 2 issues
+2026-12-19 12:54:57,103 [    INFO] [110/230] sub-C386/sub-C386_ses-20230228T172437_image+ophys.nwb: 2 issues
+2026-12-19 12:54:57,226 [    INFO] [111/230] sub-C386/sub-C386_ses-20230312T165228_image+ophys.nwb: 2 issues
+2026-12-19 12:54:57,416 [    INFO] [112/230] sub-4481/sub-4481_ses-20190312T205535_slice-slice-7_cell-B17_icephys.nwb: 2 issues
+2026-12-19 12:55:13,044 [    INFO] [113/230] sub-23/sub-23_ses-20150324T161217_slice-slice-2_cell-B3_icephys.nwb: 2 issues
+2026-12-19 12:55:30,245 [    INFO] [114/230] sub-4481/sub-4481_ses-20190312T191206_slice-slice-4_cell-P23_icephys.nwb: 2 issues
+2026-12-19 12:55:34,238 [    INFO] [115/230] sub-4481/sub-4481_ses-20190312T135804_slice-slice-1_cell-C31_icephys.nwb: 2 issues
+2026-12-19 12:55:58,552 [    INFO] [116/230] sub-4481/sub-4481_ses-20190312T172129_slice-slice-3_cell-C34_icephys.nwb: 2 issues
+2026-12-19 12:56:00,730 [    INFO] [117/230] sub-23/sub-23_ses-20150324T152016_slice-slice-2_cell-B1_icephys.nwb: 3 issues
+2026-12-19 12:56:03,959 [    INFO] [118/230] sub-235/sub-235_ses-20200921T150553_slice-slice-1_cell-C5_icephys.nwb: 2 issues
+2026-12-19 12:56:04,809 [    INFO] [119/230] sub-235/sub-235_ses-20200921T172736_slice-slice-2_cell-C10_icephys.nwb: 2 issues
+2026-12-19 12:56:09,578 [    INFO] [120/230] sub-235/sub-235_ses-20200921T173551_slice-slice-2_cell-C11_icephys.nwb: 2 issues
+2026-12-19 12:56:09,975 [    INFO] [121/230] sub-235/sub-235_ses-20200921T164032_slice-slice-2_cell-C8_icephys.nwb: 2 issues
+2026-12-19 12:56:12,646 [    INFO] [122/230] sub-23/sub-23_ses-20150324T134114_slice-slice-1_cell-C1_icephys.nwb: 2 issues
+2026-12-19 12:56:19,271 [    INFO] [123/230] sub-23/sub-23_ses-20150324T154615_slice-slice-2_cell-B2_icephys.nwb: 2 issues
+2026-12-19 12:56:40,254 [    INFO] [124/230] sub-235/sub-235_ses-20200921T143210_slice-slice-1_cell-C4_icephys.nwb: 2 issues
+2026-12-19 12:56:44,625 [    INFO] [125/230] sub-235/sub-235_ses-20200921T142415_slice-slice-1_cell-C3_icephys.nwb: 2 issues
+2026-12-19 12:56:45,356 [    INFO] [126/230] sub-235/sub-235_ses-20200921T160502_slice-slice-2_cell-C7_icephys.nwb: 2 issues
+2026-12-19 12:56:48,000 [    INFO] [127/230] sub-4945/sub-4945_ses-20190224T165621_slice-slice-3_cell-B8_icephys.nwb: 2 issues
+2026-12-19 12:56:53,319 [    INFO] [128/230] sub-235/sub-235_ses-20200921T151331_slice-slice-1_cell-C6_icephys.nwb: 2 issues
+2026-12-19 12:57:00,134 [    INFO] [129/230] sub-235/sub-235_ses-20200921T134852_slice-slice-1_cell-C2_icephys.nwb: 2 issues
+2026-12-19 12:57:03,498 [    INFO] [130/230] sub-5196/sub-5196_ses-20190307T180022_slice-slice-4_cell-C26_icephys.nwb: 2 issues
+2026-12-19 12:57:03,852 [    INFO] [131/230] sub-5196/sub-5196_ses-20190307T165205_slice-slice-3_cell-P15_icephys.nwb: 2 issues
+2026-12-19 12:57:07,087 [    INFO] [132/230] sub-235/sub-235_ses-20200921T131057_slice-slice-1_cell-C1_icephys.nwb: 2 issues
+2026-12-19 12:57:18,067 [    INFO] [133/230] sub-5196/sub-5196_ses-20190307T193233_slice-slice-5_cell-P19_icephys.nwb: 2 issues
+2026-12-19 12:57:30,295 [    INFO] [134/230] sub-4945/sub-4945_ses-20190224T171134_slice-slice-3_cell-B9_icephys.nwb: 2 issues
+2026-12-19 12:57:46,180 [    INFO] [135/230] sub-235/sub-235_ses-20200921T164324_slice-slice-2_cell-C9_icephys.nwb: 4 issues
+2026-12-19 12:57:47,777 [    INFO] [136/230] sub-5196/sub-5196_ses-20190307T153716_slice-slice-2_cell-P14_icephys.nwb: 2 issues
+2026-12-19 12:57:50,452 [    INFO] [137/230] sub-C407/sub-C407_ses-20230301T191312_image+ophys.nwb: 2 issues
+2026-12-19 12:57:51,132 [    INFO] [138/230] sub-C407/sub-C407_ses-20230303T235548_image+ophys.nwb: 2 issues
+2026-12-19 12:57:53,679 [    INFO] [139/230] sub-C407/sub-C407_ses-20230312T210559_image+ophys.nwb: 2 issues
+2026-12-19 12:58:01,518 [    INFO] [140/230] sub-5196/sub-5196_ses-20190307T173716_slice-slice-3_cell-P17_icephys.nwb: 2 issues
+2026-12-19 12:58:04,086 [    INFO] [141/230] sub-5196/sub-5196_ses-20190307T150231_slice-slice-1_cell-P13_icephys.nwb: 2 issues
+2026-12-19 12:58:07,491 [    INFO] [142/230] sub-C399/sub-C399_ses-20230303T203713_image+ophys.nwb: 2 issues
+2026-12-19 12:58:12,526 [    INFO] [143/230] sub-5196/sub-5196_ses-20190307T171238_slice-slice-3_cell-P16_icephys.nwb: 2 issues
+2026-12-19 12:58:13,486 [    INFO] [144/230] sub-5196/sub-5196_ses-20190307T190638_slice-slice-5_cell-P18_icephys.nwb: 2 issues
+2026-12-19 12:58:21,490 [    INFO] [145/230] sub-5196/sub-5196_ses-20190307T181528_slice-slice-4_cell-C27_icephys.nwb: 2 issues
+2026-12-19 12:58:38,101 [    INFO] [146/230] sub-5196/sub-5196_ses-20190307T140126_slice-slice-1_cell-P12_icephys.nwb: 2 issues
+2026-12-19 12:58:41,565 [    INFO] [147/230] sub-C399/sub-C399_ses-20230228T184051_image+ophys.nwb: 2 issues
+2026-12-19 12:58:41,600 [    INFO] [148/230] sub-C399/sub-C399_ses-20230312T175809_image+ophys.nwb: 2 issues
+2026-12-19 12:58:50,435 [    INFO] [149/230] sub-5013/sub-5013_ses-20190305T194920_slice-slice-4_cell-C24_icephys.nwb: 2 issues
+2026-12-19 12:58:55,696 [    INFO] [150/230] sub-5013/sub-5013_ses-20190305T151045_slice-slice-1_cell-C18_icephys.nwb: 2 issues
+2026-12-19 12:59:04,142 [    INFO] [151/230] sub-5013/sub-5013_ses-20190305T133841_slice-slice-1_cell-C15_icephys.nwb: 2 issues
+2026-12-19 12:59:04,905 [    INFO] [152/230] sub-5013/sub-5013_ses-20190305T144522_slice-slice-1_cell-C16_icephys.nwb: 2 issues
+2026-12-19 12:59:05,353 [    INFO] [153/230] sub-5013/sub-5013_ses-20190305T171105_slice-slice-3_cell-B12_icephys.nwb: 2 issues
+2026-12-19 12:59:05,396 [    INFO] [154/230] sub-5013/sub-5013_ses-20190305T182355_slice-slice-3_cell-B14_icephys.nwb: 2 issues
+2026-12-19 12:59:09,869 [    INFO] [155/230] sub-5013/sub-5013_ses-20190305T153945_slice-slice-1_cell-C19_icephys.nwb: 2 issues
+2026-12-19 12:59:11,786 [    INFO] [156/230] sub-5013/sub-5013_ses-20190305T174717_slice-slice-3_cell-B13_icephys.nwb: 2 issues
+2026-12-19 12:59:17,144 [    INFO] [157/230] sub-5013/sub-5013_ses-20190305T193457_slice-slice-4_cell-C23_icephys.nwb: 2 issues
+2026-12-19 12:59:17,218 [    INFO] [158/230] sub-5013/sub-5013_ses-20190305T150437_slice-slice-1_cell-C17_icephys.nwb: 2 issues
+2026-12-19 12:59:27,086 [    INFO] [159/230] sub-5013/sub-5013_ses-20190305T184959_slice-slice-4_cell-C22_icephys.nwb: 2 issues
+2026-12-19 12:59:40,158 [    INFO] [160/230] sub-5195/sub-5195_ses-20190304T165205_slice-slice-2_cell-B10_icephys.nwb: 2 issues
+2026-12-19 12:59:51,405 [    INFO] [161/230] sub-C146/sub-C146_ses-20200204T190122_slice-slice-4_cell-P52_icephys.nwb: 2 issues
+2026-12-19 12:59:52,663 [    INFO] [162/230] sub-C146/sub-C146_ses-20200204T142619_slice-slice-2_cell-C52_icephys.nwb: 2 issues
+2026-12-19 12:59:57,907 [    INFO] [163/230] sub-5195/sub-5195_ses-20190304T142612_slice-slice-1_cell-C11_icephys.nwb: 2 issues
+2026-12-19 12:59:59,539 [    INFO] [164/230] sub-C146/sub-C146_ses-20200204T134035_slice-slice-2_cell-C51_icephys.nwb: 2 issues
+2026-12-19 13:00:05,314 [    INFO] [165/230] sub-5195/sub-5195_ses-20190304T153721_slice-slice-1_cell-C13_icephys.nwb: 2 issues
+2026-12-19 13:00:10,471 [    INFO] [166/230] sub-5195/sub-5195_ses-20190304T145228_slice-slice-1_cell-C12_icephys.nwb: 2 issues
+2026-12-19 13:00:36,855 [    INFO] [167/230] sub-C146/sub-C146_ses-20200204T171159_slice-slice-3_cell-P51_icephys.nwb: 2 issues
+2026-12-19 13:00:41,212 [    INFO] [168/230] sub-5195/sub-5195_ses-20190304T185553_slice-slice-3_cell-C14_icephys.nwb: 2 issues
+2026-12-19 13:01:08,507 [    INFO] [169/230] sub-C146/sub-C146_ses-20200204T192539_slice-slice-4_cell-P53_icephys.nwb: 2 issues
+2026-12-19 13:01:09,625 [    INFO] [170/230] sub-5195/sub-5195_ses-20190304T170726_slice-slice-2_cell-B11_icephys.nwb: 2 issues
+2026-12-19 13:01:13,320 [    INFO] [171/230] sub-C409/sub-C409_ses-20230312T215530_image+ophys.nwb: 2 issues
+2026-12-19 13:01:13,471 [    INFO] [172/230] sub-C401/sub-C401_ses-20230228T193040_image+ophys.nwb: 2 issues
+2026-12-19 13:01:13,612 [    INFO] [173/230] sub-C401/sub-C401_ses-20230303T212418_image+ophys.nwb: 2 issues
+2026-12-19 13:01:13,631 [    INFO] [174/230] sub-C401/sub-C401_ses-20230312T184418_image+ophys.nwb: 2 issues
+2026-12-19 13:01:13,717 [    INFO] [175/230] sub-C409/sub-C409_ses-20230302T163218_image+ophys.nwb: 2 issues
+2026-12-19 13:01:16,980 [    INFO] [176/230] sub-C409/sub-C409_ses-20230304T003936_image+ophys.nwb: 2 issues
+2026-12-19 13:01:27,402 [    INFO] [177/230] sub-4484-/sub-4484-_ses-20190311T131723_slice-slice-1_cell-P20_icephys.nwb: 2 issues
+2026-12-19 13:01:39,674 [    INFO] [178/230] sub-4484-/sub-4484-_ses-20190311T151635_slice-slice-1_cell-P22_icephys.nwb: 2 issues
+2026-12-19 13:02:26,749 [    INFO] [179/230] sub-4484-/sub-4484-_ses-20190311T033310_slice-slice-1_cell-P21_icephys.nwb: 2 issues
+2026-12-19 13:02:29,913 [    INFO] [180/230] sub-C443/sub-C443_ses-20230312T230008_image+ophys.nwb: 2 issues
+2026-12-19 13:02:30,097 [    INFO] [181/230] sub-C443/sub-C443_ses-20230304T172526_image+ophys.nwb: 2 issues
+2026-12-19 13:02:30,153 [    INFO] [182/230] sub-C406/sub-C406_ses-20230312T204352_image+ophys/191d34e9-36dc-4d98-a951-7d04b1c5fb5b_external_file_0.mp4: OK
+2026-12-19 13:02:30,548 [    INFO] [183/230] sub-C443/sub-C443_ses-20230302T181503_image+ophys.nwb: 2 issues
+2026-12-19 13:02:30,598 [    INFO] [184/230] sub-C406/sub-C406_ses-20230303T232340_image+ophys/86907ba0-99c6-4f3f-a374-d733dbce15b7_external_file_0.mp4: OK
+2026-12-19 13:02:35,348 [    INFO] [185/230] sub-235-cage/sub-235-cage_ses-20200922T153940_slice-slice-2_cell-C5_icephys.nwb: 2 issues
+2026-12-19 13:03:00,888 [    INFO] [186/230] sub-235-cage/sub-235-cage_ses-20200922T125912_slice-slice-1_cell-C1_icephys.nwb: 2 issues
+2026-12-19 13:03:10,962 [    INFO] [187/230] sub-235-cage/sub-235-cage_ses-20200922T150420_slice-slice-2_cell-C4_icephys.nwb: 2 issues
+2026-12-19 13:03:11,634 [    INFO] [188/230] sub-235-cage/sub-235-cage_ses-20200922T132545_slice-slice-1_cell-C2_icephys.nwb: 2 issues
+2026-12-19 13:03:14,880 [    INFO] [189/230] sub-235-cage/sub-235-cage_ses-20200922T162915_slice-slice-2_cell-C7_icephys.nwb: 2 issues
+2026-12-19 13:03:16,125 [    INFO] [190/230] sub-235-cage/sub-235-cage_ses-20200922T135925_slice-slice-1_cell-C3_icephys.nwb: 2 issues
+2026-12-19 13:03:16,174 [    INFO] [191/230] sub-C406/sub-C406_ses-20230301T185359_image+ophys/3c64f217-0374-4097-bb1f-f0bc17c7dc78_external_file_0.mp4: OK
+2026-12-19 13:03:16,224 [    INFO] [192/230] sub-C398/sub-C398_ses-20230303T172601_image+ophys/06e99b29-f2f6-40b9-ad2f-cc664bc8185d_external_file_0.mp4: OK
+2026-12-19 13:03:16,271 [    INFO] [193/230] sub-C398/sub-C398_ses-20230228T181103_image+ophys/a0449956-df4a-44c8-8737-10b1a775546e_external_file_0.mp4: OK
+2026-12-19 13:03:16,318 [    INFO] [194/230] sub-C398/sub-C398_ses-20230312T173556_image+ophys/a85d0543-dba5-4d02-84e8-312dd06b7e90_external_file_0.mp4: OK
+2026-12-19 13:03:16,362 [    INFO] [195/230] sub-C370/sub-C370_ses-20230312T162000_image+ophys/9967e37f-3fdd-4c30-b689-4eeccfe108f6_external_file_0.mp4: OK
+2026-12-19 13:03:18,821 [    INFO] [196/230] sub-235-cage/sub-235-cage_ses-20200922T155231_slice-slice-2_cell-C6_icephys.nwb: 2 issues
+2026-12-19 13:03:18,869 [    INFO] [197/230] sub-C370/sub-C370_ses-20230302T183851_image+ophys/4b53f4c6-119c-4f5f-a580-d3d8040ae3f0_external_file_0.mp4: OK
+2026-12-19 13:03:18,916 [    INFO] [198/230] sub-C395/sub-C395_ses-20230312T195202_image+ophys/822fdef1-47f7-4ed6-a7c5-9b90fc5ff110_external_file_0.mp4: OK
+2026-12-19 13:03:18,963 [    INFO] [199/230] sub-C395/sub-C395_ses-20230303T223252_image+ophys/2b622792-f012-442f-9a42-5f92e25a0a53_external_file_0.mp4: OK
+2026-12-19 13:03:19,009 [    INFO] [200/230] sub-C395/sub-C395_ses-20230301T174600_image+ophys/fce687de-329d-4820-86bc-c6b58eaf05c5_external_file_0.mp4: OK
+2026-12-19 13:03:19,056 [    INFO] [201/230] sub-C392/sub-C392_ses-20230312T190756_image+ophys/79d3fca7-1d47-48d3-9430-fe83f77fbb8c_external_file_0.mp4: OK
+2026-12-19 13:03:19,101 [    INFO] [202/230] sub-C392/sub-C392_ses-20230303T214630_image+ophys/8d3cd1a6-b65f-4f1c-9ed5-867f1710d3c9_external_file_0.mp4: OK
+2026-12-19 13:03:19,146 [    INFO] [203/230] sub-C392/sub-C392_ses-20230301T162942_image+ophys/8b046fa1-ba83-461e-bc44-37f4ca6d231f_external_file_0.mp4: OK
+2026-12-19 13:03:19,192 [    INFO] [204/230] sub-C442/sub-C442_ses-20230302T175458_image+ophys/16451ce3-8bf2-4b42-84ce-dca14fdd73ba_external_file_0.mp4: OK
+2026-12-19 13:03:19,237 [    INFO] [205/230] sub-C442/sub-C442_ses-20230304T170132_image+ophys/97698bb8-56f7-483b-826a-84e992aa536f_external_file_0.mp4: OK
+2026-12-19 13:03:19,282 [    INFO] [206/230] sub-C442/sub-C442_ses-20230312T223904_image+ophys/752168f4-6b72-4278-98e5-0487b3c1a291_external_file_0.mp4: OK
+2026-12-19 13:03:19,327 [    INFO] [207/230] sub-C408/sub-C408_ses-20230312T213246_image+ophys/376ed814-913e-44bc-98cf-72fc11685524_external_file_0.mp4: OK
+2026-12-19 13:03:19,371 [    INFO] [208/230] sub-C408/sub-C408_ses-20230304T001909_image+ophys/a5f5a693-4f47-4214-91ab-98f4e166ff9c_external_file_0.mp4: OK
+2026-12-19 13:03:19,415 [    INFO] [209/230] sub-C408/sub-C408_ses-20230301T193714_image+ophys/4fe4effc-42d8-4306-8b4f-500096565f87_external_file_0.mp4: OK
+2026-12-19 13:03:19,457 [    INFO] [210/230] sub-C400/sub-C400_ses-20230228T185847_image+ophys/5c7de6cf-4382-43b8-9e19-24230c18bf9b_external_file_0.mp4: OK
+2026-12-19 13:03:19,504 [    INFO] [211/230] sub-C400/sub-C400_ses-20230303T210035_image+ophys/cb346dc9-0ec1-42e1-8cd1-c65bf751cd23_external_file_0.mp4: OK
+2026-12-19 13:03:19,549 [    INFO] [212/230] sub-C400/sub-C400_ses-20230312T182008_image+ophys/e48079ee-9943-4bba-ac68-b03b78da3664_external_file_0.mp4: OK
+2026-12-19 13:03:19,593 [    INFO] [213/230] sub-C386/sub-C386_ses-20230312T165228_image+ophys/704824ad-8c4e-4581-9653-62625e183643_external_file_0.mp4: OK
+2026-12-19 13:03:19,638 [    INFO] [214/230] sub-C386/sub-C386_ses-20230302T190448_image+ophys/ed3c4c64-a8c6-422f-a508-cb76508908a3_external_file_0.mp4: OK
+2026-12-19 13:03:19,683 [    INFO] [215/230] sub-C386/sub-C386_ses-20230228T172437_image+ophys/63380007-ec56-4e61-ac77-0044ebe65f1b_external_file_0.mp4: OK
+2026-12-19 13:03:19,728 [    INFO] [216/230] sub-C407/sub-C407_ses-20230301T191312_image+ophys/447477e7-4ac5-44b0-86dd-c1ef2ed4f3ec_external_file_0.mp4: OK
+2026-12-19 13:03:19,775 [    INFO] [217/230] sub-C407/sub-C407_ses-20230303T235548_image+ophys/78d8f3c2-588a-452b-b895-9681057e8564_external_file_0.mp4: OK
+2026-12-19 13:03:19,819 [    INFO] [218/230] sub-C407/sub-C407_ses-20230312T210559_image+ophys/bfcf2904-afce-459b-9793-f9c2f52b5d4f_external_file_0.mp4: OK
+2026-12-19 13:03:19,865 [    INFO] [219/230] sub-C399/sub-C399_ses-20230303T203713_image+ophys/088552c0-4a76-49f6-8c6e-c413ed8d8ae3_external_file_0.mp4: OK
+2026-12-19 13:03:19,910 [    INFO] [220/230] sub-C399/sub-C399_ses-20230312T175809_image+ophys/6d698328-af2d-420c-8a3a-2dfa59547908_external_file_0.mp4: OK
+2026-12-19 13:03:19,955 [    INFO] [221/230] sub-C399/sub-C399_ses-20230228T184051_image+ophys/1a7c6c9a-5a2a-44ff-94bd-2e34f6420b0d_external_file_0.mp4: OK
+2026-12-19 13:03:19,999 [    INFO] [222/230] sub-C401/sub-C401_ses-20230228T193040_image+ophys/26e56892-aaf0-4d23-9c4e-3cebffac1345_external_file_0.mp4: OK
+2026-12-19 13:03:20,043 [    INFO] [223/230] sub-C401/sub-C401_ses-20230303T212418_image+ophys/4f46b13e-6d00-4559-beb9-03312d0ddb7c_external_file_0.mp4: OK
+2026-12-19 13:03:20,088 [    INFO] [224/230] sub-C401/sub-C401_ses-20230312T184418_image+ophys/40a35733-378c-4148-8218-4c2d4febd767_external_file_0.mp4: OK
+2026-12-19 13:03:20,132 [    INFO] [225/230] sub-C409/sub-C409_ses-20230304T003936_image+ophys/81f41dec-4dce-4bcd-94fd-327f7170f40e_external_file_0.mp4: OK
+2026-12-19 13:03:20,177 [    INFO] [226/230] sub-C409/sub-C409_ses-20230302T163218_image+ophys/0ba0a34b-5646-4588-9ec1-c88956ab56af_external_file_0.mp4: OK
+2026-12-19 13:03:20,222 [    INFO] [227/230] sub-C409/sub-C409_ses-20230312T215530_image+ophys/9b0428f5-2c2b-4b3a-961c-a7f24bc32393_external_file_0.mp4: OK
+2026-12-19 13:03:20,268 [    INFO] [228/230] sub-C443/sub-C443_ses-20230312T230008_image+ophys/35a789f8-8720-4abd-a984-6565b9ee2748_external_file_0.mp4: OK
+2026-12-19 13:03:20,314 [    INFO] [229/230] sub-C443/sub-C443_ses-20230302T181503_image+ophys/1778447e-2dc7-4075-a07f-9d6160348cf3_external_file_0.mp4: OK
+2026-12-19 13:03:20,361 [    INFO] [230/230] sub-C443/sub-C443_ses-20230304T172526_image+ophys/064e3a4e-76d5-4e4e-bc2a-9b9c5fc8ca59_external_file_0.mp4: OK
+2026-12-19 13:03:21,548 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 612
+By severity:
+  ERROR: 41
+  WARNING: 341
+  INFO: 230
+By validator:
+  nwbinspector: 382
+  dandi: 230
+By standard:
+  N/A: 382
+  DANDI-LAYOUT: 230
+2026-12-19 13:03:21,548 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.47.50Z-3948.log
+2026-12-19 13:03:22,135 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-13.03.22Z-48542.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
